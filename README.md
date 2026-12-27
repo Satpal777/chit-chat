@@ -1,5 +1,11 @@
 # ChitChat 🎥
 
+## Preview
+
+[![ChitChat with options to start or join a call](screenshots/preview.jpg)](screenshots/preview.jpg)
+
+The local preview shows the Angular landing page before a call starts. No camera or microphone access was needed to capture it.
+
 A modern, peer-to-peer video calling application built with Angular 21 and WebRTC. ChitChat enables secure, direct video communication between users without requiring a central server for media streaming.
 
 ![Angular](https://img.shields.io/badge/Angular-21.0-red?logo=angular)
